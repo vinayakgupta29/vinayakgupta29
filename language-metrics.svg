@@ -68,14 +68,14 @@
         y="23"
         class="language-count"
         fill="#c9d1d9">
-        30 languages
+        31 languages
     </text>
     
 
             <path
                 d="
                     M 16.00 41
-                    H 210.63
+                    H 207.49
                     V 49
                     H 16.00
                     A 4 4 0 0 1
@@ -92,72 +92,72 @@
             
 
             <rect
-                x="210.63"
+                x="207.49"
                 y="41"
-                width="87.42"
+                width="86.04"
                 height="8"
                 fill="#00B4AB"
             />
             
 
             <rect
-                x="298.05"
+                x="293.53"
                 y="41"
-                width="63.99"
+                width="62.98"
                 height="8"
                 fill="#dea584"
             />
             
 
             <rect
-                x="362.05"
+                x="356.51"
                 y="41"
-                width="52.06"
+                width="51.24"
                 height="8"
                 fill="#00ADD8"
             />
             
 
             <rect
-                x="414.11"
+                x="407.74"
                 y="41"
-                width="47.89"
+                width="47.37"
                 height="8"
                 fill="#f1e05a"
             />
             
 
             <rect
-                x="462.00"
+                x="455.11"
                 y="41"
-                width="38.13"
+                width="46.03"
                 height="8"
                 fill="#3572A5"
             />
             
 
             <rect
-                x="500.13"
+                x="501.14"
                 y="41"
-                width="19.48"
+                width="19.17"
                 height="8"
                 fill="#ec915c"
             />
             
 
             <rect
-                x="519.61"
+                x="520.31"
                 y="41"
-                width="17.47"
+                width="17.19"
                 height="8"
                 fill="#8b949e"
             />
             
 
             <rect
-                x="537.07"
+                x="537.50"
                 y="41"
-                width="17.39"
+                width="17.12"
                 height="8"
                 fill="#3178c6"
             />
@@ -165,7 +165,7 @@
 
             <path
                 d="
-                    M 554.47 41
+                    M 554.62 41
                     H 560.00
                     A 4 4 0 0 1
                       564.00
@@ -174,7 +174,7 @@
                     A 4 4 0 0 1
                       560.00
                       49.00
-                    H 554.47
+                    H 554.62
                     Z
                 "
                 fill="#000080"
@@ -223,7 +223,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            35.98%
+            35.41%
         </text>
         
 
@@ -259,7 +259,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            15.84%
+            15.59%
         </text>
         
 
@@ -295,7 +295,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            11.59%
+            11.41%
         </text>
         
 
@@ -331,7 +331,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            9.43%
+            9.28%
         </text>
         
 
@@ -357,7 +357,7 @@
             y="148"
             class="value"
             fill="#8b949e">
-            242.0 KB
+            243.2 KB
         </text>
         
 
@@ -367,7 +367,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            8.68%
+            8.58%
         </text>
         
 
@@ -393,7 +393,7 @@
             y="148"
             class="value"
             fill="#8b949e">
-            192.7 KB
+            236.3 KB
         </text>
         
 
@@ -403,7 +403,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            6.91%
+            8.34%
         </text>
         
 
@@ -439,7 +439,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            3.53%
+            3.47%
         </text>
         
 
@@ -475,7 +475,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            3.16%
+            3.11%
         </text>
         
 
@@ -511,7 +511,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            3.15%
+            3.10%
         </text>
         
 
@@ -547,7 +547,7 @@
             text-anchor="end"
             class="value"
             fill="#8b949e">
-            1.73%
+            1.70%
         </text>
         
 </svg>
